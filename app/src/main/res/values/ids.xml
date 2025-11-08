@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="classTitle" type="id" />
+    <item name="recyclerViewStudents" type="id" />
+    <item name="fabAddStudent" type="id" />
+</resources>

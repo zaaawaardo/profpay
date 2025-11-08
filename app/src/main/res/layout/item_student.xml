@@ -1,0 +1,107 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_margin="8dp"
+    android:background="@drawable/student_item_bg"
+    android:elevation="4dp">
+
+    <!-- Student Name -->
+    <TextView
+        android:id="@+id/studentName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="John Doe"
+        android:textStyle="bold"
+        android:textSize="21sp"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="2dp" />
+
+    <!-- Phone -->
+    <TextView
+        android:id="@+id/studentPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📞 +213 555 000 111"
+        android:textColor="#546E7A"
+        android:textSize="15sp"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="6dp" />
+
+    <!-- Attendance -->
+    <TextView
+        android:id="@+id/studentAttand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="✅ Attended: 0 classes"
+        android:textColor="#616161"
+        android:textSize="15sp"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="4dp" />
+
+    <!-- Last Payment -->
+    <TextView
+        android:id="@+id/studentLastPay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Last pay: --/--/----"
+        android:textColor="#616161"
+        android:textSize="15sp"
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="4dp" />
+
+    <!-- Payment Status -->
+    <TextView
+        android:id="@+id/studentPaymentStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⛔ Not Paid"
+        android:textColor="#D32F2F"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/status_bg"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="6dp"
+        android:layout_gravity="start" />
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginTop="10dp">
+
+        <Button
+            android:id="@+id/btnAttand"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Attend"
+            android:backgroundTint="#2196F3"
+            android:textColor="@android:color/white"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginEnd="8dp"
+            android:elevation="2dp"
+            android:paddingVertical="10dp" />
+
+        <Button
+            android:id="@+id/btnPay"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Pay"
+            android:backgroundTint="#4CAF50"
+            android:textColor="@android:color/white"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-medium"
+            android:elevation="2dp"
+            android:paddingVertical="10dp" />
+    </LinearLayout>
+
+</LinearLayout>

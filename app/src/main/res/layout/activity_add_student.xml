@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- 🟦 Title -->
+        <TextView
+            android:id="@+id/addStudentTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Student to Class"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="28dp"
+            android:background="@drawable/title_bg"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="8dp"
+            android:elevation="3dp" />
+
+        <!-- 🧍 First Name -->
+        <EditText
+            android:id="@+id/inputFirstName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="First Name"
+            android:inputType="textPersonName"
+            android:background="@drawable/edittext_bg"
+            android:fontFamily="sans-serif"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 🧍‍♂️ Last Name -->
+        <EditText
+            android:id="@+id/inputLastName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Last Name"
+            android:inputType="textPersonName"
+            android:background="@drawable/edittext_bg"
+            android:fontFamily="sans-serif"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- ☎️ Phone -->
+        <EditText
+            android:id="@+id/inputPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone Number"
+            android:inputType="phone"
+            android:background="@drawable/edittext_bg"
+            android:fontFamily="sans-serif"
+            android:padding="14dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- 💾 Save Student Button -->
+        <Button
+            android:id="@+id/btnSaveStudent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add New Student"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#3F51B5"
+            android:fontFamily="sans-serif-medium"
+            android:padding="14dp"
+            android:elevation="4dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- 🧑‍🏫 Add Existing Student Button -->
+
+    </LinearLayout>
+</ScrollView>
